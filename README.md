@@ -1,4 +1,4 @@
-src="./banner.png.jpg"
+![Banner de perfil de Pablo Reyes](banner.png.jpg)
 
 <p align="center">
   <img src="./banner.png" alt="Banner de perfil de Pablo Reyes" width="100%" />
