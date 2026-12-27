@@ -1,1 +1,69 @@
-# Pablo-Reyes-Nace
+src="./banner.png.jpg"
+
+<p align="center">
+  <img src="./banner.png" alt="Banner de perfil de Pablo Reyes" width="100%" />
+</p>
+
+# Hola, soy Pablo Reyes
+
+**Técnico Profesional en Redes de Comunicación en Banreservas** | **Desarrollador Backend Java & Spring Boot**
+
+Combino experiencia diaria en redes de comunicación (formación **CCNA en el ITLA**) con desarrollo de APIs REST y microservicios en **Java 17/21**, **Spring Boot**, **Spring Cloud**, **Spring Security**, **SQL**, **JavaScript**, **Angular** y **Vue.js**.
+
+---
+
+## Stack principal
+
+![Java](https://shields.io)
+![Spring Boot](https://shields.io)
+![Spring Security](https://shields.io)
+![Keycloak](https://shields.io)
+![Redis](https://shields.io)
+![Swagger](https://shields.io)
+![Postman](https://shields.io)
+![Jenkins](https://shields.io)
+![Docker](https://shields.io)
+![Kubernetes](https://shields.io)
+![Angular](https://shields.io)
+![Vue.js](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+
+---
+
+## Uso diario y base sólida
+
+- **Redes e infraestructura:** Redes de comunicación en **Banreservas**, conectividad empresarial y formación **Cisco CCNA (ITLA)**.
+- **Backend Java:** **Java LTS (17 / 21)**, **Maven**, **Gradle**, **Spring Boot**, **Spring Web**, **Spring Validation (Jakarta Bean Validation)**, **MapStruct**, **Lombok** y **`BigDecimal`** para cálculos monetarios exactos.
+- **Datos y pruebas:** **Spring Data JPA / Hibernate**, **Spring JDBC / JdbcTemplate**, **SQL**, **springdoc-openapi (Swagger UI)** y **Postman**.
+- **Frontend y control de versiones:** **JavaScript**, **Angular**, **Vue.js**, **Git** y **GitHub**.
+
+## Ecosistema bancario y microservicios en práctica
+
+- **Persistencia, migraciones y caché:** **jOOQ**, **PostgreSQL**, **Oracle Database**, **IBM Db2**, **Microsoft SQL Server**, **Flyway**, **Liquibase** y **Redis (Spring Data Redis)** para caché, sesiones y *rate limiting*.
+- **Microservicios e integración:** **Spring Cloud Gateway** (**Kong**, **Apigee**), **Spring Cloud Config Server**, **Spring Cloud Netflix Eureka**, **Consul**, **OpenFeign**, **RestClient / WebClient**, **Resilience4j**, **Apache Kafka**, **RabbitMQ**, **IBM MQ** e **ISO 8583 (jPOS)**.
+- **Seguridad y cumplimiento:** **Spring Security**, **OAuth 2.0**, **OpenID Connect (OIDC)**, **JWT**, **Keycloak**, **Okta**, **Microsoft Entra ID**, **TLS / mTLS**, **HashiCorp Vault** y **Spring Data Envers**.
+- **Pruebas automatizadas:** **JUnit 5**, **Mockito**, **Spring Boot Test**, **MockMvc**, **Testcontainers**, **WireMock**, **Spring Cloud Contract**, **Pact**, **JMeter** y **k6**.
+- **Observabilidad, calidad y CI/CD:** **Spring Boot Actuator**, **Micrometer**, **Prometheus**, **Grafana**, **OpenTelemetry** (**Jaeger**, **Zipkin**, **Tempo**), **SLF4J + Logback** (**ELK**, **OpenSearch**, **Splunk**), **SonarQube**, **OWASP Dependency-Check**, **Snyk**, **Trivy**, **Jenkins**, **GitLab CI**, **GitHub Actions**, **Azure DevOps**, **Docker**, **Kubernetes** y **Red Hat OpenShift**.
+- **Consistencia transaccional:** Claves de idempotencia (*idempotency keys*), bloqueo optimista (`@Version`) y pesimista en JPA, y patrón **Outbox transaccional**.
+
+---
+
+## Proyectos destacados
+
+- **`platform-discovery-config`** — Arquitectura base con **Spring Cloud Netflix Eureka** y **Spring Cloud Config Server** para descubrimiento de servicios y configuración centralizada por ambiente.
+- **`api-segura-keycloak`** — API REST en **Java 21** y **Spring Boot** protegida con **Spring Security**, **OAuth 2.0 / OIDC (JWT)** mediante **Keycloak** y documentación interactiva en **Swagger UI**.
+- **`catalogo-cache-redis`** — Servicio REST con **Redis (Spring Data Redis)** para caché de catálogos, control de velocidad (*rate limiting*), validación con `BigDecimal` y colección lista para **Postman**.
+
+---
+
+## Formación destacada
+
+- **CCNA** — Instituto Tecnológico de Las Américas (**ITLA**)
+- **Programación y desarrollo web:** Java, Spring Boot, Spring Security, JavaScript, Angular, Vue.js, SQL / Bases de datos, Git y GitHub
+
+---
+
+## Contacto
+
+- GitHub: [@cristian123uvabomb-prog](https://github.com)
