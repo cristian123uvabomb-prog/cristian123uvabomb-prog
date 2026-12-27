@@ -14,7 +14,7 @@ Combino experiencia diaria en redes de comunicación (formación **CCNA en el IT
 
 ## Stack principal
 
-![Java](https://img.shields.io/badge/Java_17_%7C_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java](https://shields.io)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
